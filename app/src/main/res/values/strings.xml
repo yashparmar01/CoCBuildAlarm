@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CoC Build Alarm</string>
+    <string name="add_timer">Add Timer</string>
+    <string name="add_account">Add Account</string>
+    <string name="no_timers">No timers yet. Tap + to add one.</string>
+    <string name="alarm_label_hint">Label (e.g., Town Hall Upgrade)</string>
+    <string name="days">Days</string>
+    <string name="hours">Hours</string>
+    <string name="minutes">Minutes</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+</resources>
